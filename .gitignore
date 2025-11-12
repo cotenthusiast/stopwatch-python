@@ -1,0 +1,14 @@
+# cache files
+__pycache__/
+*.py[cod]
+
+# IDE Settings
+.idea/
+.vscode/
+
+# virtual environments
+venv/
+env/
+
+# GUI python file
+stopwatch_GUI.py
